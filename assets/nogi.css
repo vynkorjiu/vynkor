@@ -1,0 +1,13 @@
+.vk-nogi-immersive{position:relative;overflow:hidden;isolation:isolate;padding:88px 0;background:#151515}
+.vk-nogi-background{position:absolute;inset:0 0 0 auto;width:72%;height:100%;object-fit:cover;object-position:center 58%;z-index:-2;opacity:.9;transition:transform 1s ease}
+.vk-nogi-immersive::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#151515 0%,#151515 30%,rgba(21,21,21,.82) 44%,rgba(21,21,21,.23) 70%,rgba(21,21,21,.08) 100%)}
+.vk-nogi-immersive .vk-nogi-layout{display:block;min-height:480px}
+.vk-nogi-immersive .vk-copy,.vk-nogi-immersive .vk-nogi-details{max-width:440px}
+.vk-nogi-immersive .vk-nogi-details{border:0;padding:0;margin-top:28px}
+.vk-nogi-immersive .vk-nogi-details>p{color:#eee}
+.vk-nogi-immersive .vk-nogi-schedule{border-color:#777}
+.vk-nogi-immersive .vk-nogi-schedule span{color:#eee}
+@media(any-hover:hover) and (any-pointer:fine){.vk-nogi-immersive:hover .vk-nogi-background{transform:scale(1.035)}}
+@media(max-width:640px){.vk-nogi-immersive{padding:44px 0 280px}.vk-nogi-background{width:100%;object-position:center bottom}.vk-nogi-immersive::before{background:linear-gradient(180deg,#151515 0%,rgba(21,21,21,.97) 30%,rgba(21,21,21,.88) 48%,rgba(21,21,21,.35) 70%,rgba(21,21,21,.08) 100%)}.vk-nogi-immersive .vk-nogi-layout{min-height:0}.vk-nogi-immersive .vk-nogi-details{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){.vk-nogi-background{transition:none!important;transform:none!important}}
+@media(max-width:640px){.vk-nogi-background{top:auto;bottom:0;height:500px;object-position:center 65%}}
