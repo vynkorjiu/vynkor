@@ -8,7 +8,7 @@ document.querySelectorAll('.vk-bond-photo img, .vk-team-photo, .vk-coach-photo i
 });
 
 // Keep each mentor's existing crop and inline positioning intact.
-document.querySelectorAll('img[src$="paulo-atualizado.jpeg"], img[src$="lori-atualizada.jpeg"], img[src$="joao-atualizado.jpeg"]').forEach(img => {
+document.querySelectorAll('img[src$="paulo-atualizado.jpeg"], img[src$="lori-atualizada.jpeg"]').forEach(img => {
   img.parentElement.classList.add('vk-photo-frame');
 });
 
